@@ -16,7 +16,6 @@ dist-ssr
 *.local.*
 
 # Editor directories and files
-.vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
@@ -45,3 +44,4 @@ result
 
 # Python bytecode (scripts/)
 __pycache__/
+config.bat

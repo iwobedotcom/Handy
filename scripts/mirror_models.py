@@ -57,6 +57,8 @@ from boto3.s3.transfer import TransferConfig
 from huggingface_hub import hf_hub_download
 from tqdm import tqdm
 
+import utils.transport
+import utils.session
 CACHE_CONTROL = "public, max-age=31536000, immutable"
 DOWNLOAD_ATTEMPTS = 3
 CHUNK = 8 * 1024 * 1024
